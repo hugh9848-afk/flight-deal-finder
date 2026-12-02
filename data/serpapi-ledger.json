@@ -1,663 +1,68 @@
 {
-  "month": "2026-11",
+  "month": "2026-12",
   "calls": [
     {
-      "at": "2026-11-01T00:01:02.724Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-01T00:01:07.057Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-01T00:01:34.369Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-01T00:01:38.796Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-01T00:02:06.866Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-01T00:02:10.879Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-01T00:02:50.032Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-01T00:02:56.495Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-01T00:03:17.757Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-01T00:03:21.194Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-02T00:28:51.238Z",
+      "at": "2026-12-02T16:39:59.288Z",
       "engine": "google_travel_explore",
       "state": "reserved"
     },
     {
-      "at": "2026-11-02T00:29:27.509Z",
+      "at": "2026-12-02T16:40:12.064Z",
       "engine": "google_travel_explore",
       "state": "reserved"
     },
     {
-      "at": "2026-11-02T00:29:50.335Z",
+      "at": "2026-12-02T16:40:37.620Z",
       "engine": "google_flights_deals",
       "state": "reserved"
     },
     {
-      "at": "2026-11-02T00:31:09.024Z",
+      "at": "2026-12-02T16:41:53.850Z",
       "engine": "google_flights",
       "state": "reserved"
     },
     {
-      "at": "2026-11-02T00:31:13.254Z",
+      "at": "2026-12-02T16:42:03.859Z",
       "engine": "google_flights",
       "state": "reserved"
     },
     {
-      "at": "2026-11-02T00:31:40.844Z",
+      "at": "2026-12-02T16:42:35.242Z",
       "engine": "google_flights",
       "state": "reserved"
     },
     {
-      "at": "2026-11-02T00:31:43.873Z",
+      "at": "2026-12-02T16:42:38.816Z",
       "engine": "google_flights",
       "state": "reserved"
     },
     {
-      "at": "2026-11-02T00:32:01.353Z",
+      "at": "2026-12-02T16:42:59.967Z",
       "engine": "google_flights",
       "state": "reserved"
     },
     {
-      "at": "2026-11-02T00:32:05.784Z",
+      "at": "2026-12-02T16:43:04.302Z",
       "engine": "google_flights",
       "state": "reserved"
     },
     {
-      "at": "2026-11-02T00:32:22.196Z",
+      "at": "2026-12-02T16:43:25.380Z",
       "engine": "google_flights",
       "state": "reserved"
     },
     {
-      "at": "2026-11-02T00:32:30.851Z",
+      "at": "2026-12-02T16:43:43.497Z",
       "engine": "google_flights",
       "state": "reserved"
     },
     {
-      "at": "2026-11-02T00:32:56.815Z",
+      "at": "2026-12-02T16:44:05.821Z",
       "engine": "google_flights",
       "state": "reserved"
     },
     {
-      "at": "2026-11-02T00:33:03.227Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-05T01:24:13.787Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-05T01:24:34.515Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-05T01:24:49.507Z",
-      "engine": "google_flights_deals",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-05T01:26:04.201Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-05T01:26:14.164Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-05T01:26:42.331Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-05T01:26:51.756Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-05T01:27:23.201Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-05T01:27:28.229Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-05T01:27:53.655Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-05T01:27:57.193Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-05T01:28:26.928Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-05T01:28:34.554Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-08T00:22:38.234Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-08T00:22:45.551Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-08T00:23:05.775Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-08T00:23:11.129Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-08T00:23:42.448Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-08T00:23:46.549Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-11T01:09:47.379Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-11T01:10:02.842Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-11T01:10:25.352Z",
-      "engine": "google_flights_deals",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-11T01:11:46.792Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-11T01:12:04.012Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-11T01:12:23.022Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-11T01:12:31.781Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-11T01:12:55.535Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-11T01:13:04.385Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-11T01:13:35.191Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-11T01:13:42.848Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-11T01:14:13.358Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-11T01:14:21.694Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-14T01:22:14.895Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-14T01:22:41.344Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-14T01:22:53.855Z",
-      "engine": "google_flights_deals",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-14T01:24:21.474Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-14T01:24:28.125Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-14T01:24:47.553Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-14T01:24:56.887Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-14T01:25:29.467Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-14T01:25:35.777Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-14T01:26:11.313Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-14T01:26:20.627Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-14T01:26:39.887Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-14T01:26:44.015Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-17T03:36:51.555Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-17T03:37:32.728Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-17T03:38:00.238Z",
-      "engine": "google_flights_deals",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-17T03:39:21.674Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-17T03:39:25.515Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-17T03:39:46.189Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-17T03:40:02.865Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-17T03:40:22.946Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-17T03:40:27.836Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-17T03:41:09.366Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-17T03:41:19.958Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-17T03:41:51.577Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-17T03:42:00.049Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-20T02:10:37.064Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-20T02:10:47.546Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-20T02:10:57.867Z",
-      "engine": "google_flights_deals",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-20T02:12:27.718Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-20T02:12:33.922Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-20T02:13:00.541Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-20T02:13:05.497Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-20T02:13:43.134Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-20T02:13:49.992Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-20T02:14:11.622Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-20T02:14:19.929Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-20T02:14:49.790Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-23T01:29:09.923Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-23T01:29:18.104Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-23T01:29:37.585Z",
-      "engine": "google_flights_deals",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-23T01:31:06.983Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-23T01:31:10.645Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-23T01:31:32.478Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-23T01:31:36.584Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-23T01:32:02.533Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-23T01:32:07.163Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-23T01:32:19.775Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-23T01:32:23.106Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-23T01:32:52.705Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-23T01:33:00.531Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-26T03:26:56.566Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-26T03:27:08.727Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-26T03:27:35.435Z",
-      "engine": "google_flights_deals",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-26T03:28:57.566Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-26T03:29:02.318Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-26T03:29:38.042Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-26T03:29:42.289Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-26T03:30:05.470Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-26T03:30:11.609Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-26T03:30:41.006Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-26T03:30:49.676Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-26T03:31:24.350Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-26T03:31:33.903Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-29T01:56:18.062Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-29T01:56:32.744Z",
-      "engine": "google_travel_explore",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-29T01:56:53.752Z",
-      "engine": "google_flights_deals",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-29T01:58:14.050Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-29T01:58:19.564Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-29T01:59:03.447Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-29T01:59:07.219Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-29T01:59:32.503Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-29T01:59:39.339Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-29T02:00:03.249Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-29T02:00:08.677Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-29T02:00:36.650Z",
-      "engine": "google_flights",
-      "state": "reserved"
-    },
-    {
-      "at": "2026-11-29T02:00:45.621Z",
+      "at": "2026-12-02T16:44:09.907Z",
       "engine": "google_flights",
       "state": "reserved"
     }
