@@ -41,7 +41,7 @@ jobs:
     timeout-minutes: 15
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -56,6 +56,7 @@ jobs:
         run: npm test
 
       - name: 특가 스캔 실행
+        id: scan
         env:
           TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
           TRAVELPAYOUTS_MARKER: ${{ secrets.TRAVELPAYOUTS_MARKER }}
@@ -75,23 +76,56 @@ jobs:
           SCAN_REGIONS: ${{ inputs.regions }}
         timeout-minutes: 10
         run: node src/cli.js scan --provider=all --regions="$SCAN_REGIONS"
-
       # 새 후보가 있으면 이슈로 올립니다.
       # 휴대폰 GitHub 앱이 이 순간 푸시 알림을 띄웁니다.
-      # 별도 계정·토큰이 필요 없고, 지난 알림이 목록으로 남습니다.
+      #
+      # 여기서 한 번 미끄러졌다고 사이트 배포까지 건너뛰면 안 됩니다
+      # (2026-12-11 실제로 그래서 사이트가 12-05 자료에 멈춰 있었습니다).
+      # 그래서 continue-on-error 로 "넘어가되 기록은 남김" 으로 둡니다.
       - name: 새 후보를 이슈로 알리기
+        id: notify
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           COUNT=$(node -e "try{console.log(JSON.parse(require('fs').readFileSync('web/data/alerts.json','utf8')).count)}catch{console.log(0)}")
+          # 숫자가 아니면 0 으로 봅니다 (숫자 비교에서 단계가 통째로 죽지 않게)
+          case "$COUNT" in ''|*[!0-9]*) COUNT=0 ;; esac
           echo "알릴 후보: $COUNT 건"
-          if [ "$COUNT" -gt 0 ]; then
-            node -e "console.log(JSON.parse(require('fs').readFileSync('web/data/alerts.json','utf8')).text)" > /tmp/alert.md
-            TITLE="✈️ 인천 출발 특가 후보 ${COUNT}건 ($(TZ=Asia/Seoul date +%m/%d))"
-            gh issue create --title "$TITLE" --body-file /tmp/alert.md
-          else
+          if [ "$COUNT" -eq 0 ]; then
             echo "새로 알릴 것이 없습니다"
+            exit 0
           fi
+
+          node -e "console.log(JSON.parse(require('fs').readFileSync('web/data/alerts.json','utf8')).text)" > /tmp/alert.md
+          if [ ! -s /tmp/alert.md ]; then
+            echo "알림 본문이 비어 있습니다" > /tmp/alert.md
+          fi
+          TITLE="✈️ 인천 출발 특가 후보 ${COUNT}건 ($(TZ=Asia/Seoul date +%m/%d))"
+
+          # 깃허브가 잠깐 삐끗할 때가 있어 세 번까지 다시 시도합니다.
+          for i in 1 2 3; do
+            if gh issue create --title "$TITLE" --body-file /tmp/alert.md; then
+              echo "알림을 올렸습니다"
+              exit 0
+            fi
+            echo "이슈 올리기 실패 ($i/3)"
+            if [ "$i" -lt 3 ]; then sleep 20; fi
+          done
+
+          # 세 번 다 실패했습니다.
+          # 스캔은 이미 "이 후보는 알렸다"고 수첩(alert-state.json)에 적어 둔 상태입니다.
+          # 그대로 두면 **영영 다시 안 알립니다.** 그래서 수첩을 원래대로 되돌려
+          # 다음 실행에서 같은 후보를 다시 알리게 만듭니다.
+          git checkout -- data/alert-state.json || true
+          echo "::error::특가 알림 이슈를 올리지 못했습니다. 알림 수첩을 되돌렸으니 다음 실행에서 다시 알립니다."
+          {
+            echo '### ⚠️ 이슈로 올리지 못한 알림 (내용은 아래 그대로입니다)'
+            echo '```'
+            cat /tmp/alert.md
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit 1
 
       - name: 결과를 실행 요약에 표시
         if: always()
@@ -133,9 +167,38 @@ jobs:
           # 그래도 안 되면 가격 이력만 못 남길 뿐, 스캔 결과와 배포는 살립니다.
           echo "::warning::가격 이력을 저장하지 못했습니다. 다음 실행에서 다시 시도합니다."
 
+      # ───────── 사이트 배포 ─────────
+      # 조건은 "스캔이 성공했을 때" 하나뿐입니다.
+      # - 알림·이력 저장이 미끄러져도 사이트는 최신으로 갱신됩니다.
+      # - 반대로 스캔이 실패했으면 web/data 가 비어 있으므로 배포하지 않습니다
+      #   (배포하면 사이트의 자료가 통째로 사라집니다).
       - uses: actions/configure-pages@v6
+        if: always() && steps.scan.outcome == 'success'
       - uses: actions/upload-pages-artifact@v5
+        if: always() && steps.scan.outcome == 'success'
         with:
           path: web
-      - id: deployment
+
+      - name: 사이트 배포
+        id: deploy1
+        if: always() && steps.scan.outcome == 'success'
+        continue-on-error: true
         uses: actions/deploy-pages@v5
+
+      # 2026-12-08 에 "github-pages 꾸러미를 못 찾겠다"며 1초 만에 실패했습니다.
+      # 깃허브 쪽 일시적인 문제라 잠깐 뒤 다시 하면 됩니다.
+      - name: 배포 재시도 전 잠깐 기다리기
+        if: always() && steps.deploy1.outcome == 'failure'
+        run: sleep 30
+      - name: 사이트 배포 (다시 시도)
+        id: deploy2
+        if: always() && steps.deploy1.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+
+      # 알림을 못 보낸 건 마지막에 실패로 남깁니다.
+      # (메일이 와야 사람이 알아차립니다. 배포는 위에서 이미 끝냈습니다)
+      - name: 알림 실패를 마지막에 알리기
+        if: always() && steps.notify.outcome == 'failure'
+        run: |
+          echo "::error::특가 알림을 이슈로 올리지 못했습니다. 실행 요약(Summary)에 알림 내용이 그대로 들어 있습니다."
+          exit 1
